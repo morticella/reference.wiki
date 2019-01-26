@@ -1,7 +1,7 @@
 # Start a new typescript project step by step
 
 ```
-$ npm install rxjs webpack webpack-dev-server typescript ts-loader
+$ npm install webpack webpack-dev-server typescript ts-loader
 ```
 if you don't have already installed webpack CLI
 ```
@@ -46,3 +46,24 @@ module.exports = {
     }
 };
 ```
+tsconfig.json
+
+```
+{
+    "compilerOptions": {
+      "outDir": "./dist/",
+      "sourceMap": true,
+      "noImplicitAny": true,
+      "module": "es6",
+      "moduleResolution": "node",
+      "target": "es6",
+      "allowJs": true,
+      "lib": [
+        "es2017",
+        "dom"
+      ]
+    }
+}
+```
+
+inspired by [CodingTheSmartWay](https://medium.com/codingthesmartway-com-blog/getting-started-with-rxjs-part-1-setting-up-the-development-environment-creating-observables-db76ce053725)
