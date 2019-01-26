@@ -20,7 +20,7 @@ ng serve
 
 ### [RXJS reference](https://rxjs-dev.firebaseapp.com/api)
 
-### [TS reference](TypeScript.md)
+### [TS reference](TypeScript)
 
 # Angular CLI
 
