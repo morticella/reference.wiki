@@ -21,7 +21,7 @@ so
 ```
 $ npm run start
 ```
-webpack.config.js
+**webpack.config.js**
 
 ```
 const path = require('path');
@@ -65,5 +65,6 @@ module.exports = {
     }
 }
 ```
+### [See Schema](https://github.com/morticella/bulbs)
 
 inspired by [CodingTheSmartWay](https://medium.com/codingthesmartway-com-blog/getting-started-with-rxjs-part-1-setting-up-the-development-environment-creating-observables-db76ce053725)
