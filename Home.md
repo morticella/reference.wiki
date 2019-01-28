@@ -18,7 +18,7 @@ ng serve
 
 ### [JS reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 
-### [RXJS reference](https://rxjs-dev.firebaseapp.com/api)
+### [RXJS reference](https://github.com/morticella/reference/wiki/RxJs)
 
 ### [TS reference](TypeScript)
 
