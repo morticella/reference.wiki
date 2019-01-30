@@ -21,6 +21,17 @@ so
 ```
 $ npm run start
 ```
+To build dist version in scripts **package.json**
+
+```
+"build": "webpack"
+```
+so
+
+```
+$ npm run build
+```
+
 **webpack.config.js**
 
 ```
@@ -65,6 +76,20 @@ module.exports = {
     }
 }
 ```
+### TSlint
+
+In case of problem with tslint
+
+```
+tslint -c tslint.json 'src/**/*.ts'
+```
+
+or
+
+```
+npm install tslint -g
+```
+
 ### [See Schema](https://github.com/morticella/bulbs)
 
 inspired by [CodingTheSmartWay](https://medium.com/codingthesmartway-com-blog/getting-started-with-rxjs-part-1-setting-up-the-development-environment-creating-observables-db76ce053725)
