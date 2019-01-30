@@ -1,7 +1,7 @@
 # Start a new typescript project step by step
 
 ```
-$ npm install webpack webpack-dev-server typescript ts-loader
+$ npm install webpack webpack-dev-server typescript ts-loader --save-dev
 ```
 if you don't have already installed **webpack CLI**
 ```
