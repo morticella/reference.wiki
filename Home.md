@@ -29,3 +29,6 @@ ng serve
 ```
 ng g c dashboard/main/reports/listReports --module ../reports.module
 ```
+## Legacy
+
+### Angularjs
