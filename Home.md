@@ -36,3 +36,7 @@ ng g c dashboard/main/reports/listReports --module ../reports.module
 ### [AngularJS](https://github.com/morticella/reference/wiki/Angular-JS)
 
 * [Drag and Drop Library](http://marceljuenemann.github.io/angular-drag-and-drop-lists/demo/#/nested)
+
+# Project
+
+* [API to open DOC and CSV in the browser](https://api.onlyoffice.com/)
