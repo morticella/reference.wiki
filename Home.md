@@ -24,6 +24,8 @@ ng serve
 
 ### [TS reference](TypeScript)
 
+### [GIT GUI COMMANDS](https://git-scm.com/docs)
+
 # Angular CLI
 
 ## Add a component to another module example
